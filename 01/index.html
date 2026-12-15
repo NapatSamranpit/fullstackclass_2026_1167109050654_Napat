@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ณภัทร สำราญพิศ | ประวัติส่วนตัว</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#profile" data-nav="profile">ณภัทร สำราญพิศ</a>
+    <nav class="menu" aria-label="เมนูหลัก">
+      <a href="#profile" data-nav="profile" class="menu-link">ประวัติส่วนตัว</a>
+      <a href="#contact" data-nav="contact" class="menu-link">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= หน้าที่ 1: ประวัติส่วนตัว ================= -->
+    <section id="view-profile" class="view" aria-labelledby="profile-title">
+
+      <div class="hero">
+        <div class="avatar" aria-hidden="true">ณภ</div>
+        <div class="hero-text">
+          <h1 id="profile-title">ณภัทร สำราญพิศ </h1>
+          <p class="role">นักพัฒนาเว็บไซต์ฝั่งหน้าบ้าน (Front-end Developer)</p>
+          <p class="intro">
+            ผมชอบเปลี่ยนแบบร่างให้เป็นเว็บไซต์ที่ใช้งานง่าย โหลดเร็ว และเปิดดูได้ดีทั้งบนมือถือและคอมพิวเตอร์
+          </p>
+          <a class="btn" href="#contact" data-nav="contact">ส่งข้อความหาผม</a>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <article class="block">
+          <h2>ข้อมูลทั่วไป</h2>
+          <dl class="facts">
+            <div><dt>อายุ</dt><dd id="age">21 ปี</dd></div>
+            <div><dt>Git</dt><dd> https://github.com/NapatSamranpit</dd></div>
+            <div><dt>อีเมล</dt><dd>napatxxx05@gmail.com</dd></div>
+          </dl>
+        </article>
+
+        <article class="block">
+          <h2>ทักษะ</h2>
+          <ul class="skills">
+            <li>
+              <div class="skill-head"><span>HTML</span><span>70%</span></div>
+              <div class="bar"><span data-level="90"></span></div>
+            </li>
+            <li>
+              <div class="skill-head"><span>CSS</span><span>60%</span></div>
+              <div class="bar"><span data-level="85"></span></div>
+            </li>
+            <li>
+              <div class="skill-head"><span>JavaScript</span><span>65%</span></div>
+              <div class="bar"><span data-level="75"></span></div>
+            </li>
+            <li>
+              <div class="skill-head"><span>Git / GitHub</span><span>70%</span></div>
+              <div class="bar"><span data-level="70"></span></div>
+            </li>
+            <li>
+              <div class="skill-head"><span>Figma</span><span>70%</span></div>
+              <div class="bar"><span data-level="65"></span></div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="block wide">
+          <h2>โปรเจกต์ที่เคยทำ</h2>
+          <ol class="timeline">
+            <li>
+              <span class="when">2569</span>
+              <h3>เว็บไซต์ประวัติส่วนตัว (MyCV)</h3>
+              <p>ออกแบบและพัฒนาเว็บด้วย HTML, CSS และ JavaScript </p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="block">
+          <h2>งานอดิเรก</h2>
+          <ul class="chips">
+            <li>ดูหนัง</li>
+            <li>ปั่นจักรยาน</li>
+            <li>ฟังเพลง</li>
+            <li>เล่นเกม</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= หน้าที่ 2: ฟอร์มติดต่อ ================= -->
+    <section id="view-contact" class="view" aria-labelledby="contact-title" hidden>
+
+      <div class="contact-wrap">
+        <div class="contact-side">
+          <h1 id="contact-title">ติดต่อณภัทร</h1>
+          <p>
+            สนใจจ้างงาน ร่วมโปรเจกต์ หรืออยากพูดคุยเรื่องเว็บไซต์ กรอกแบบฟอร์มด้านข้าง
+            ผมจะตอบกลับภายใน 2 วันทำการ
+          </p>
+          <p class="side-note">อีเมล:napatxxx05@gmail.com<br></p>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">ชื่อ-นามสกุล</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="เช่น สมหญิง รักเรียน">
+            <small class="error" id="name-error" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">อีเมล</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com">
+            <small class="error" id="email-error" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">เบอร์โทรศัพท์</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="0812345678">
+            <small class="error" id="phone-error" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="subject">หัวข้อ</label>
+            <input type="text" id="subject" name="subject" placeholder="เช่น สอบถามงานออกแบบเว็บไซต์">
+            <small class="error" id="subject-error" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">ข้อความ</label>
+            <textarea id="message" name="message" rows="5" placeholder="เล่ารายละเอียดที่อยากให้ผมช่วย"></textarea>
+            <small class="error" id="message-error" role="alert"></small>
+          </div>
+
+          <button type="submit" class="btn">ส่งข้อความ</button>
+        </form>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span>ณภัทร สำราญพิศ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
